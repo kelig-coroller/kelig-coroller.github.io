@@ -9,15 +9,25 @@
 <body>
 <nav class="navbar">
     <a class="logo" href="#accueil"><span class="logo-k">K</span><span class="logo-c">C</span></a>
-
-    <div class="nav-links">
-        <a href="#accueil">Accueil</a>
-        <a href="#profil">À propos</a>
-        <a href="#parcours">Parcours</a>
-        <a href="#competences">Compétences</a>
-        <a href="#experiences">Expériences</a>
-        <a href="#contact">Contact</a>
-    </div>
+<button class="menu-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+<div class="nav-links" id="mobile-nav">
+    <a href="#accueil">Accueil</a>
+    <a href="#profil">À propos</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#competences">Compétences</a>
+    <a href="#experiences">Expériences</a>
+    <a href="#projets">Projets</a>
+    <a href="#passions">Passions</a>
+    <a href="#contact">Contact</a>
+</div>
 </nav>
     <section id="accueil" class="hero">
 
@@ -53,7 +63,7 @@
 
         <div class="about-text">
 
-            <h3>Bonjour, moi c'est Kélig !</h3>
+            <h3>Bonjour, moi c'est Kélig&nbsp;!</h3>
 
             <p>
                 Étudiant en deuxième année de licence MIASHS
@@ -266,7 +276,12 @@
                         <span>Physique</span>
                         <span>Raisonnement scientifique</span>
                     </div>
-
+<a href="documents/recommandation-ensai.pdf"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="research-link">
+    Lettre de recommandation – Professeure de mathématiques ↗
+</a>
                 </details>
 
                 <details class="journey-item">
@@ -547,7 +562,7 @@
 
                 </div>
 
-                <a href="documents/rapport-stage-irisa.pdf"
+                <a href="documents/COROLLER_KELIG_L1_STAGE_LABORATOIRE_IRISA_2026.pdf"
                    target="_blank"
                    rel="noopener noreferrer"
                    class="research-link">
@@ -1439,7 +1454,7 @@
 
                         <div class="professional-documents">
 
-                            <a href="documents/rapport-premier-emploi.pdf"
+                            <a href="documents/rapport-stage-tribs.pdf"
                                target="_blank"
                                rel="noopener noreferrer">
 
@@ -1447,7 +1462,7 @@
 
                             </a>
 
-                            <a href="documents/recommandation-tribs.pdf"
+                            <a href="documents/recommandation-giner.pdf"
                                target="_blank"
                                rel="noopener noreferrer">
 
@@ -1768,6 +1783,764 @@
     </div>
 
 </section>
+
+<!-- 06 — AU-DELÀ DES ÉTUDES -->
+
+<section id="passions" class="passions-section">
+
+    <div class="passions-container">
+
+        <div class="passions-label">
+            06 — AU-DELÀ DES ÉTUDES
+        </div>
+
+        <h2 class="passions-title">
+            Le sport.<br>
+            <span>Bien plus qu'une passion.</span>
+        </h2>
+
+        <p class="passions-intro">
+            Depuis mon enfance, le sport occupe une place essentielle
+            dans mon quotidien. Pratiquant, arbitre, bénévole et
+            passionné, j'y ai développé des valeurs qui accompagnent
+            aujourd'hui mon parcours universitaire.
+        </p>
+
+        <!-- HANDBALL -->
+
+        <div class="sport-feature">
+
+            <div class="sport-feature-image">
+
+                <img src="images/sport/action01.jpg"
+                     alt="Kélig en match de handball"
+                     loading="lazy">
+
+                <div class="sport-image-label">
+                    HANDBALL — UNE PASSION DEPUIS L'ENFANCE
+                </div>
+
+            </div>
+
+            <div class="sport-feature-content">
+
+                <span class="sport-kicker">
+                    01 / MON PARCOURS SPORTIF
+                </span>
+
+                <div class="sport-big-number">
+                    14<span> ans</span>
+                </div>
+
+                <h3>Grandir avec le handball.</h3>
+
+                <p>
+                    Environ douze années de pratique au
+                    Brocéli'hand Club de Montfort-sur-Meu,
+                    avant de poursuivre cette passion à
+                    l'Université de Bretagne Occidentale.
+                </p>
+
+                <p>
+                    Bien plus qu'une activité sportive, le handball
+                    m'a transmis le goût de l'effort, la persévérance,
+                    l'esprit d'équipe et le dépassement de soi.
+                </p>
+
+                <div class="sport-tags">
+                    <span>Esprit d'équipe</span>
+                    <span>Persévérance</span>
+                    <span>Engagement</span>
+                    <span>Dépassement de soi</span>
+                </div>
+
+                <div class="sport-club">
+
+                    <img src="images/sport/club.png"
+                         alt="Logo du Brocéli'hand Club"
+                         loading="lazy">
+
+                    <div>
+                        <strong>Brocéli'hand Club</strong>
+                        <small>Montfort-sur-Meu · Bretagne</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- FRISE PHOTOGRAPHIQUE HANDBALL -->
+
+<div class="handball-history">
+
+    <div class="history-header">
+
+        <span class="sport-kicker">
+            RETOUR EN IMAGES
+        </span>
+
+        <h3>Des années de passion.</h3>
+
+        <p>
+            Des premiers matchs aux dernières saisons en club,
+            des souvenirs qui ont marqué mon parcours sportif.
+        </p>
+
+    </div>
+
+    <div class="history-scroll">
+
+        <article class="history-card">
+            <div class="history-year">Les débuts</div>
+            <img src="images/sport/debut.JPG"
+                 alt="Mes débuts au handball"
+                 loading="lazy">
+            <h4>Les premiers pas</h4>
+        </article>
+
+        <article class="history-card">
+            <div class="history-year">2014</div>
+            <img src="images/sport/equipe-2014.jpg"
+                 alt="Équipe de handball en 2014"
+                 loading="lazy">
+            <h4>Les premières années</h4>
+        </article>
+
+        <article class="history-card">
+            <div class="history-year">2015</div>
+            <img src="images/sport/equipe-2015.jpg"
+                 alt="Équipe de handball en 2015"
+                 loading="lazy">
+            <h4>Grandir ensemble</h4>
+        </article>
+
+        <article class="history-card">
+            <div class="history-year">2016</div>
+            <img src="images/sport/equipe-2016.jpg"
+                 alt="Équipe de handball en 2016"
+                 loading="lazy">
+            <h4>Le plaisir du collectif</h4>
+        </article>
+
+        <article class="history-card">
+            <div class="history-year">2018</div>
+            <img src="images/sport/equipe-2018.jpg"
+                 alt="Équipe de handball en 2018"
+                 loading="lazy">
+            <h4>De nouveaux souvenirs</h4>
+        </article>
+
+        <article class="history-card">
+            <div class="history-year">2019</div>
+            <img src="images/sport/equipe-2019.jpg"
+                 alt="Équipe de handball en 2019"
+                 loading="lazy">
+            <h4>Continuer à progresser</h4>
+        </article>
+
+        <article class="history-card">
+            <div class="history-year">2022</div>
+            <img src="images/sport/equipe-2022.jpg"
+                 alt="Équipe de handball en 2022"
+                 loading="lazy">
+            <h4>La force du collectif</h4>
+        </article>
+
+        <article class="history-card">
+            <div class="history-year">2023</div>
+            <img src="images/sport/équipe-2023.png"
+                 alt="Équipe de handball en 2023"
+                 loading="lazy">
+            <h4>Toujours la même passion</h4>
+        </article>
+
+    </div>
+
+    <div class="history-footer">
+        ← Faites défiler pour découvrir mon parcours →
+    </div>
+
+</div>
+<!-- 02 - ARBITRAGE -->
+
+<div class="referee-section">
+
+    <div class="referee-heading">
+        <span>02 / ARBITRAGE & ENGAGEMENT</span>
+        <h3>Apprendre à décider.</h3>
+        <p>
+            Une autre manière de vivre le sport,
+            au-delà du rôle de joueur.
+        </p>
+    </div>
+
+    <div class="referee-card">
+
+        <div class="referee-content">
+
+            <div class="referee-number">
+                5<span> ans</span>
+            </div>
+
+            <div class="referee-badge">
+                JEUNE ARBITRE DÉPARTEMENTAL
+            </div>
+
+            <h3>De joueur à arbitre.</h3>
+
+            <p>
+                Pendant cinq années, j'ai exercé la fonction
+                de jeune arbitre départemental au sein du
+                Brocéli'hand Club de Montfort-sur-Meu.
+            </p>
+
+            <p>
+                Cette expérience bénévole m'a appris à prendre
+                des décisions rapidement, à gérer la pression,
+                à communiquer et à faire respecter les règles
+                avec impartialité.
+            </p>
+
+            <p>
+                Mon engagement dans l'arbitrage s'est terminé
+                avec mon départ du club pour poursuivre
+                mes études universitaires.
+            </p>
+
+            <div class="referee-tags">
+                <span>Prise de décision</span>
+                <span>Impartialité</span>
+                <span>Gestion de la pression</span>
+                <span>Communication</span>
+                <span>Responsabilité</span>
+            </div>
+
+        </div>
+
+        <div class="referee-image">
+
+            <img src="images/sport/arbitrage.jpg"
+                 alt="Kélig en situation d'arbitrage"
+                 loading="lazy">
+
+            <div class="referee-caption">
+                SUR LE TERRAIN — JEUNE ARBITRE
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="referee-gallery">
+
+        <h4>Un engagement bénévole au sein du club.</h4>
+
+        <div class="referee-gallery-grid">
+
+    <a href="images/sport/arbitre-bénévole.png"
+       target="_blank" rel="noopener"
+       class="referee-photo">
+
+        <img src="images/sport/arbitre-bénévole.png"
+             alt="Les arbitres bénévoles du club"
+             loading="lazy">
+
+        <span class="referee-marker"
+              style="--x: 7%; --y: 52%;">
+            <span class="referee-marker-label">Kélig</span>
+        </span>
+
+    </a>
+
+    <a href="images/sport/arbitre-bénévole2.png"
+       target="_blank" rel="noopener"
+       class="referee-photo">
+
+        <img src="images/sport/arbitre-bénévole2.png"
+             alt="Le collectif des bénévoles"
+             loading="lazy">
+
+        <span class="referee-marker"
+              style="--x: 42%; --y: 81%;">
+            <span class="referee-marker-label">Kélig</span>
+        </span>
+
+    </a>
+
+</div>
+
+    </div>
+
+</div>
+
+<!-- FIN ARBITRAGE -->
+<!-- 03 / AUTRES PASSIONS -->
+
+<div class="other-passions">
+
+    <div class="other-passions-header">
+
+        <span class="sport-subtitle">
+            03 / MES AUTRES PASSIONS
+        </span>
+
+        <h3>La curiosité comme moteur.</h3>
+
+        <p>
+            Au-delà du handball, mes centres d'intérêt
+            reflètent mon goût pour le sport, la stratégie,
+            la compétition et le dépassement de soi.
+        </p>
+
+    </div>
+
+    <div class="passions-bento">
+
+        <!-- FOOTBALL -->
+
+<article class="passion-tile passion-football">
+
+    <div class="passion-football-image">
+        <img src="images/sport/brest.jpeg"
+             alt="Ma passion pour le football"
+             loading="lazy">
+    </div>
+
+    <div class="passion-tile-content">
+
+        <span class="passion-category">
+            01 / FOOTBALL
+        </span>
+
+        <h4>Bien plus qu'un supporter.</h4>
+
+        <p>
+            Tout a commencé avec mon premier maillot,
+            celui du FC Barcelone. Depuis, ma passion
+            pour le football n'a cessé de grandir.
+        </p>
+
+        <p>
+            Du Roazhon Park au stade Francis-Le Blé,
+            j'aime découvrir les stades et vivre
+            l'ambiance des tribunes.
+        </p>
+
+        <p>
+            Je m'intéresse également aux choix tactiques,
+            aux transferts, aux performances des joueurs
+            et aux statistiques. Cette passion nourrit
+            mon intérêt pour l'analyse de données
+            appliquée au sport.
+        </p>
+
+        <div class="passion-tags">
+            <span>Football</span>
+            <span>Tactique</span>
+            <span>Statistiques</span>
+            <span>Sport Data</span>
+        </div>
+
+    </div>
+
+</article>
+
+
+
+
+        <!-- SPORT AU QUOTIDIEN -->
+
+        <article class="passion-tile passion-training">
+
+            <span class="passion-category">
+                02 / ACTIVITÉ PHYSIQUE
+            </span>
+
+            <h4>Toujours en mouvement.</h4>
+
+            <p>
+                Handball universitaire, musculation,
+                fitness, course à pied et trail.
+            </p>
+
+            <div class="trail-highlight">
+
+                <img src="images/sport/trail.png"
+                     alt="Trail de Médréac"
+                     loading="lazy">
+
+                <div>
+                    <strong>14 <small>km</small></strong>
+                    <span>Trail de Médréac</span>
+                    <span>Mai 2026</span>
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- GALERIE FOOTBALL -->
+
+<div class="football-gallery">
+
+    <span class="passion-category">
+        RETOUR EN IMAGES
+    </span>
+
+    <h3>Des maillots, des stades, une passion.</h3>
+
+    <p>
+        De mon premier maillot aux découvertes de stades,
+        des souvenirs qui témoignent de ma passion pour le football.
+    </p>
+
+    <div class="football-gallery-track">
+
+        <figure>
+            <img src="images/sport/barcelone.JPG"
+                 alt="Mon premier maillot">
+            <figcaption>Mon premier maillot</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/camp-nou.JPG"
+                 alt="FC Barcelone">
+            <figcaption>À la découverte du FC Barcelone</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/rennes.png"
+                 alt="Roazhon Park">
+            <figcaption>Roazhon Park</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/brest.jpeg"
+                 alt="Stade Brestois">
+            <figcaption>Les couleurs brestoises</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/francis-le-ble.png"
+                 alt="Stade Francis-Le Blé">
+            <figcaption>Francis-Le Blé</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/stade-01.jpg"
+                 alt="Découverte sportive">
+            <figcaption>À la découverte des stades</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/stade-02.jpg"
+                 alt="Stade de football">
+            <figcaption>De nouvelles enceintes</figcaption>
+        </figure>
+
+    </div>
+
+    <div class="football-gallery-hint">
+        ← Faites défiler pour découvrir mes souvenirs →
+    </div>
+
+</div>
+
+<!-- FIN GALERIE FOOTBALL -->
+
+
+        <!-- JEUX DE STRATÉGIE -->
+
+        <article class="passion-tile passion-strategy">
+
+            <div class="passion-icon">
+                ♞
+            </div>
+
+            <span class="passion-category">
+                03 / STRATÉGIE
+            </span>
+
+            <h4>Réfléchir. Anticiper.</h4>
+
+            <p>
+                Échecs, tarot, belote et poker :
+                des jeux qui stimulent ma réflexion,
+                ma logique et ma capacité d'anticipation.
+            </p>
+
+        </article>
+
+
+        <!-- JEUX VIDÉO -->
+
+        <article class="passion-tile passion-gaming">
+
+            <div class="passion-icon">
+                ◈
+            </div>
+
+            <span class="passion-category">
+                04 / GAMING
+            </span>
+
+            <h4>Jouer collectif.</h4>
+
+            <p>
+                Les jeux vidéo pratiqués en équipe,
+                pour leur dimension stratégique,
+                compétitive et collaborative.
+            </p>
+
+        </article>
+
+
+        <!-- CULTURE SPORTIVE -->
+
+        <article class="passion-tile passion-culture">
+
+            <div class="passion-icon">
+                ◎
+            </div>
+
+            <span class="passion-category">
+                05 / CULTURE SPORTIVE
+            </span>
+
+            <h4>Le sport sous toutes ses formes.</h4>
+
+            <p>
+                Rugby, athlétisme, pétanque et grands
+                événements sportifs : une curiosité qui
+                dépasse largement mes propres pratiques.
+            </p>
+
+        </article>
+
+        <!-- GALERIE AUTRES SPORTS -->
+
+<div class="football-gallery autres-sports-gallery">
+
+    <span class="passion-category">
+        DE NOUVELLES EXPERIENCES
+    </span>
+
+    <h3>Découvrir. Apprendre. Se dépasser.</h3>
+
+    <p>
+        Au-delà du handball et du football, j'aime découvrir
+        de nouvelles disciplines, relever des défis et partager
+        des expériences sportives variées.
+    </p>
+
+    <div class="football-gallery-track">
+
+        <figure>
+            <img src="images/sport/ski.jpg"
+                 alt="Ski" loading="lazy">
+            <figcaption>Ski — Le plaisir de la glisse</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/parapente.jpg"
+                 alt="Parapente" loading="lazy">
+            <figcaption>Parapente — Prendre de la hauteur</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/canyoning.jpg"
+                 alt="Canyoning" loading="lazy">
+            <figcaption>Canyoning — Repousser ses limites</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/tir-arc.JPG"
+                 alt="Tir à l'arc" loading="lazy">
+            <figcaption>Tir à l'arc — Concentration et précision</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/canoe.jpg"
+                 alt="Canoë" loading="lazy">
+            <figcaption>Canoë — Au fil de l'eau</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/accro.JPG"
+                 alt="Accrobranche" loading="lazy">
+            <figcaption>Accrobranche — Le goût de l'aventure</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/sport/petanque.jpg"
+                 alt="Pétanque" loading="lazy">
+            <figcaption>Pétanque — Précision et compétition</figcaption>
+        </figure>
+
+    </div>
+
+    <div class="football-gallery-hint">
+        ← Faites défiler pour découvrir mes activités →
+    </div>
+
+</div>
+
+<!-- FIN GALERIE AUTRES SPORTS -->
+
+    </div>
+
+    <div class="passions-signature">
+
+        <span>●</span>
+
+        Curiosité, esprit collectif et dépassement de soi.
+
+    </div>
+
+</div>   
+    </div>
+
+
+</section>
+<!-- =========================================
+     07 — CONTACT
+========================================= -->
+
+<section id="contact" class="contact-section">
+
+    <div class="contact-container">
+
+        <span class="contact-label">
+            07 — CONTACT
+        </span>
+
+        <h2 class="contact-title">
+            Construisons la suite.
+            <span>Échangeons ensemble.</span>
+        </h2>
+
+        <p class="contact-intro">
+            Étudiant en mathématiques et économie,
+            je suis ouvert aux rencontres, aux échanges
+            et aux opportunités dans les domaines des
+            statistiques, de la data et du sport.
+        </p>
+
+        <div class="contact-grid">
+
+            <!-- EMAIL -->
+
+            <a href="mailto:keligcoroller@gmail.com"
+               class="contact-card">
+
+                <div class="contact-icon">@</div>
+
+                <h3>E-mail</h3>
+
+                <p>keligcoroller@gmail.com</p>
+
+                <span class="contact-action">
+                    Me contacter ↗
+                </span>
+
+            </a>
+
+            <!-- LINKEDIN -->
+
+            <a href="https://www.linkedin.com/in/kelig-coroller-sportetnumerique"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-card">
+
+                <div class="contact-icon">in</div>
+
+                <h3>LinkedIn</h3>
+
+                <p>Mon réseau professionnel</p>
+
+                <span class="contact-action">
+                    Découvrir mon profil ↗
+                </span>
+
+            </a>
+
+            <!-- GITHUB -->
+
+            <a href="https://github.com/kelig-coroller"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-card">
+
+                <div class="contact-icon">&lt;/&gt;</div>
+
+                <h3>GitHub</h3>
+
+                <p>Mes projets et réalisations</p>
+
+                <span class="contact-action">
+                    Explorer mes projets ↗
+                </span>
+
+            </a>
+
+            <!-- CV -->
+
+            <a href="documents/CV_L2_Kelig_Coroller_Etudiant_MIASHS.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-card">
+
+                <div class="contact-icon">CV</div>
+
+                <h3>Curriculum vitæ</h3>
+
+                <p>Mon parcours en un document</p>
+
+                <span class="contact-action">
+                    Consulter mon CV ↗
+                </span>
+
+            </a>
+
+        </div>
+
+        <div class="contact-signature">
+
+            <span class="contact-dot"></span>
+
+            Mathématiques · Data Science · Sport
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FIN CONTACT -->
 <script src="script.js"></script>
+
+<footer class="portfolio-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-identity">
+            <strong>Kélig Coroller</strong>
+            <p>Mathématiques · Data Science · Sport</p>
+        </div>
+
+        <div class="footer-copyright">
+            © 2026 Kélig Coroller
+            <br>
+            Portfolio personnel
+        </div>
+
+        <a href="#" class="footer-top">
+            Retour en haut ↑
+        </a>
+
+    </div>
+
+</footer>
 </body>
 </html>

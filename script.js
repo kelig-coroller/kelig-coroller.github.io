@@ -43,3 +43,50 @@ const observateur = new IntersectionObserver((entries) => {
 compteurs.forEach(compteur => {
     observateur.observe(compteur);
 });
+
+/* =========================================
+   MENU DE NAVIGATION MOBILE
+========================================= */
+
+const mobileMenuToggle = document.querySelector(".menu-toggle");
+const mobileNavLinks = document.querySelector("#mobile-nav");
+
+if (mobileMenuToggle && mobileNavLinks) {
+
+    function closeMobileMenu() {
+        mobileMenuToggle.classList.remove("active");
+        mobileNavLinks.classList.remove("active");
+        mobileMenuToggle.setAttribute("aria-expanded", "false");
+        mobileMenuToggle.setAttribute("aria-label", "Ouvrir le menu");
+    }
+
+    mobileMenuToggle.addEventListener("click", () => {
+
+        const isOpen = mobileNavLinks.classList.toggle("active");
+
+        mobileMenuToggle.classList.toggle("active", isOpen);
+        mobileMenuToggle.setAttribute("aria-expanded", String(isOpen));
+        mobileMenuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Fermer le menu" : "Ouvrir le menu"
+        );
+
+    });
+
+    mobileNavLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", closeMobileMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            closeMobileMenu();
+        }
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 900) {
+            closeMobileMenu();
+        }
+    });
+
+}

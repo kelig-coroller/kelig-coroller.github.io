@@ -2232,3 +2232,1278 @@ body {
 .logo:hover .logo-c {
     transform: translateX(2px);
 }
+/* =========================================
+   06 — AU-DELÀ DES ÉTUDES
+========================================= */
+
+.passions-section {
+    background: #f4f6f9;
+    color: #12233b;
+    padding: 110px 40px;
+    text-align: left;
+}
+
+.passions-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.passions-label {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+.passions-title {
+    font-size: clamp(42px, 6vw, 82px);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    color: #12233b;
+    margin: 0 0 30px;
+}
+
+.passions-title span {
+    color: #008c95;
+}
+
+.passions-intro {
+    max-width: 740px;
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 60px;
+}
+
+/* Présentation du handball */
+
+.sport-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    background: white;
+    border: 1px solid #dfe4ea;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(18, 35, 59, 0.06);
+}
+
+.sport-feature-image {
+    position: relative;
+    min-height: 500px;
+    overflow: hidden;
+}
+
+.sport-feature-image img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.7s ease;
+}
+
+.sport-feature-image:hover img {
+    transform: scale(1.05);
+}
+
+.sport-image-label {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    padding: 15px;
+    background: rgba(10, 25, 45, 0.85);
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.sport-feature-content {
+    padding: 40px;
+}
+
+.sport-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #008c95;
+}
+
+.sport-big-number {
+    font-size: 100px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -5px;
+    color: #008c95;
+    margin: 30px 0 20px;
+}
+
+.sport-big-number span {
+    font-size: 32px;
+    letter-spacing: -1px;
+}
+
+.sport-feature-content h3 {
+    font-size: 30px;
+    color: #12233b;
+    margin-bottom: 20px;
+}
+
+.sport-feature-content p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.sport-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 25px 0;
+}
+
+.sport-tags span {
+    padding: 8px 13px;
+    border-radius: 30px;
+    background: #e5f4f3;
+    color: #008c95;
+    font-size: 12px;
+}
+
+.sport-club {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-top: 25px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.sport-club img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.sport-club strong {
+    display: block;
+    color: #12233b;
+}
+
+.sport-club small {
+    display: block;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+/* Adaptation aux petits écrans */
+
+@media (max-width: 850px) {
+
+    .sport-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .sport-feature-image {
+        min-height: 320px;
+    }
+
+    .passions-section {
+        padding: 70px 20px;
+    }
+
+    .sport-feature-content {
+        padding: 25px;
+    }
+
+}
+/* =========================================
+   FRISE PHOTOGRAPHIQUE HANDBALL
+========================================= */
+
+.handball-history {
+    margin-top: 85px;
+}
+
+.history-header {
+    margin-bottom: 35px;
+}
+
+.history-header h3 {
+    font-size: clamp(28px, 4vw, 38px);
+    color: #12233b;
+    letter-spacing: -1px;
+    margin: 15px 0;
+}
+
+.history-header p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+.history-scroll {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 15px 0 25px;
+}
+
+.history-card {
+    position: relative;
+    flex: 0 0 285px;
+    min-width: 0;
+    scroll-snap-align: start;
+    background: white;
+    border: 1px solid #dfe4ea;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.history-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(18, 35, 59, 0.1);
+}
+
+.history-year {
+    color: #008c95;
+    font-size: 25px;
+    font-weight: 800;
+    padding: 20px;
+}
+
+.history-card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.history-card:hover img {
+    transform: scale(1.04);
+}
+
+.history-card h4 {
+    color: #12233b;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 20px;
+    margin: 0;
+}
+
+.history-scroll::-webkit-scrollbar {
+    height: 6px;
+}
+
+.history-scroll::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 10px;
+}
+
+.history-scroll::-webkit-scrollbar-thumb {
+    background: #008c95;
+    border-radius: 10px;
+}
+
+.history-footer {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+
+    .history-card {
+        flex-basis: 245px;
+    }
+
+    .handball-history {
+        margin-top: 55px;
+    }
+
+}
+/* =========================================
+   06 — AU-DELÀ DES ÉTUDES
+   02 — ARBITRAGE & ENGAGEMENT
+========================================= */
+
+.referee-section {
+    margin-top: 100px;
+    padding-top: 45px;
+    border-top: 1px solid #d5dce3;
+}
+
+/* Introduction */
+
+.referee-heading {
+    margin-bottom: 35px;
+}
+
+.referee-heading > span {
+    color: #008c95;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.referee-heading h3 {
+    color: #112238;
+    font-size: clamp(30px, 4vw, 46px);
+    margin: 18px 0;
+}
+
+.referee-heading p {
+    color: #697687;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Carte principale */
+
+.referee-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #101f33;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(15, 30, 50, 0.12);
+}
+
+.referee-content {
+    padding: 45px;
+    text-align: left;
+}
+
+.referee-number {
+    font-size: 105px;
+    font-weight: 800;
+    line-height: 1;
+    color: #5bd9df;
+    letter-spacing: -5px;
+    margin-bottom: 20px;
+}
+
+.referee-number span {
+    font-size: 30px;
+    letter-spacing: 0;
+}
+
+.referee-badge {
+    display: inline-block;
+    color: #5bd9df;
+    border: 1px solid rgba(91, 217, 223, 0.3);
+    background: rgba(91, 217, 223, 0.08);
+    padding: 9px 14px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.referee-content h3 {
+    color: #ffffff;
+    font-size: 32px;
+    margin: 25px 0;
+}
+
+.referee-content p {
+    color: #b7c4d4;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* Compétences */
+
+.referee-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 30px;
+}
+
+.referee-tags span {
+    background: rgba(91, 217, 223, 0.10);
+    color: #7ce0e4;
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+/* Photographie principale */
+
+.referee-image {
+    position: relative;
+    min-height: 450px;
+    overflow: hidden;
+}
+
+.referee-image img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.referee-image:hover img {
+    transform: scale(1.05);
+}
+
+.referee-caption {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    background: rgba(12, 26, 43, 0.88);
+    backdrop-filter: blur(8px);
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* Galerie des arbitres bénévoles */
+
+.referee-gallery {
+    margin-top: 45px;
+}
+
+.referee-gallery h4 {
+    color: #112238;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.referee-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.referee-gallery-grid a {
+    display: block;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #dce2e8;
+    border-radius: 16px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.referee-gallery-grid img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background: #101f33;
+}
+
+.referee-gallery-grid a:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(15, 30, 50, 0.15);
+}
+
+/* Adaptation téléphone et tablette */
+
+@media (max-width: 850px) {
+
+    .referee-card {
+        grid-template-columns: 1fr;
+    }
+
+    .referee-content {
+        padding: 30px;
+    }
+
+    .referee-image {
+        min-height: 350px;
+    }
+
+    .referee-number {
+        font-size: 80px;
+    }
+
+    .referee-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .referee-gallery-grid img {
+        height: auto;
+    }
+}
+/* Repères photographiques — Arbitrage */
+
+.referee-photo {
+    position: relative;
+}
+
+.referee-marker {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: 30px;
+    height: 30px;
+    border: 2px solid #5bd9df;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 12px rgba(91, 217, 223, 0.6);
+    pointer-events: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.referee-marker-label {
+    position: absolute;
+    top: 50%;
+    left: calc(100% + 10px);
+    transform: translateY(-50%);
+    background: #101f33;
+    color: #5bd9df;
+    border: 1px solid #5bd9df;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.referee-marker-label::before {
+    content: "";
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    width: 11px;
+    height: 2px;
+    background: #5bd9df;
+}
+
+.referee-photo:hover .referee-marker {
+    box-shadow: 0 0 22px #5bd9df;
+}
+/* =========================================
+   06 — AUTRES PASSIONS
+========================================= */
+
+.other-passions {
+    margin-top: 100px;
+    padding-top: 60px;
+    border-top: 1px solid #d5dce3;
+}
+
+.other-passions-header {
+    margin-bottom: 40px;
+}
+
+.other-passions-header h3 {
+    font-size: clamp(30px, 4vw, 44px);
+    color: #122238;
+    letter-spacing: -1.5px;
+    margin: 18px 0;
+}
+
+.other-passions-header p {
+    max-width: 760px;
+    color: #687587;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* MOSAÏQUE */
+
+.passions-bento {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.passion-tile {
+    position: relative;
+    min-width: 0;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #dce2e8;
+    border-radius: 22px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.passion-tile:hover {
+    transform: translateY(-5px);
+    border-color: #008b91;
+    box-shadow: 0 15px 35px rgba(18, 34, 56, 0.08);
+}
+
+.passion-category {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #008b91;
+    margin-bottom: 18px;
+}
+
+.passion-tile h4 {
+    color: #122238;
+    font-size: 25px;
+    line-height: 1.2;
+    margin: 0 0 18px;
+    letter-spacing: -0.5px;
+}
+
+.passion-tile p {
+    color: #687587;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 0 15px;
+}
+
+
+/* GRANDE CARTE FOOTBALL */
+
+.passion-football {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 38% 1fr;
+    padding: 0;
+    min-height: 350px;
+}
+
+.passion-football-image {
+    position: relative;
+    min-height: 100%;
+    overflow: hidden;
+    background: #17283d;
+}
+
+.passion-football-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.passion-football:hover img {
+    transform: scale(1.05);
+}
+
+.passion-tile-content {
+    padding: 35px;
+    align-self: center;
+}
+
+.passion-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.passion-tags span {
+    padding: 7px 13px;
+    border-radius: 30px;
+    background: #e5f4f3;
+    color: #00858b;
+    font-size: 12px;
+}
+
+
+/* SPORT ET TRAIL */
+
+.passion-training {
+    background: #122238;
+    border-color: #122238;
+}
+
+.passion-training .passion-category {
+    color: #5bd9df;
+}
+
+.passion-training h4 {
+    color: #ffffff;
+}
+
+.passion-training p {
+    color: #b6c4d2;
+}
+
+.trail-highlight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.trail-highlight img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    background: white;
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.trail-highlight strong {
+    display: block;
+    font-size: 46px;
+    color: #5bd9df;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.trail-highlight small {
+    font-size: 20px;
+}
+
+.trail-highlight span {
+    display: block;
+    font-size: 12px;
+    color: #b6c4d2;
+    margin-top: 5px;
+}
+
+
+/* CARTES COMPLÉMENTAIRES */
+
+.passion-strategy,
+.passion-gaming,
+.passion-culture {
+    min-height: 260px;
+}
+
+.passion-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    background: #e5f4f3;
+    color: #008b91;
+    font-size: 35px;
+    margin-bottom: 28px;
+    transition: transform 0.3s ease;
+}
+
+.passion-tile:hover .passion-icon {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+.passion-gaming .passion-icon {
+    background: #eaeef6;
+    color: #465e91;
+}
+
+.passion-culture .passion-icon {
+    background: #f5eee0;
+    color: #b18b40;
+}
+
+
+/* SIGNATURE */
+
+.passions-signature {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 45px;
+    color: #687587;
+    font-size: 14px;
+    text-align: center;
+}
+
+.passions-signature span {
+    color: #008b91;
+    font-size: 10px;
+}
+
+
+/* ADAPTATION TABLETTE */
+
+@media (max-width: 1000px) {
+
+    .passions-bento {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .passion-football {
+        grid-column: span 2;
+    }
+
+}
+
+
+/* ADAPTATION MOBILE */
+
+@media (max-width: 650px) {
+
+    .other-passions {
+        margin-top: 60px;
+        padding-top: 40px;
+    }
+
+    .passions-bento {
+        grid-template-columns: 1fr;
+    }
+
+    .passion-football {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+    }
+
+    .passion-football-image {
+        min-height: 320px;
+    }
+
+    .passion-tile {
+        padding: 25px;
+    }
+
+    .passion-football {
+        padding: 0;
+    }
+
+    .passion-tile-content {
+        padding: 25px;
+    }
+
+}
+/* =========================================
+   GALERIE FOOTBALL
+========================================= */
+
+.football-gallery {
+    grid-column: 1 / -1;
+    min-width: 0;
+    margin: 20px 0 35px;
+}
+
+.football-gallery h3 {
+    font-size: 32px;
+    color: #122033;
+    margin: 12px 0 15px;
+    letter-spacing: -1px;
+}
+
+.football-gallery > p {
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.football-gallery-track {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: #008c95 #e2e8f0;
+}
+
+.football-gallery-track figure {
+    flex: 0 0 285px;
+    margin: 0;
+    background: white;
+    border: 1px solid #dfe3e8;
+    border-radius: 18px;
+    overflow: hidden;
+    scroll-snap-align: start;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.football-gallery-track figure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(18, 32, 51, 0.10);
+}
+
+.football-gallery-track img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.football-gallery-track figcaption {
+    padding: 18px;
+    color: #122033;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.football-gallery-hint {
+    text-align: center;
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 15px;
+}
+
+.football-gallery-track::-webkit-scrollbar {
+    height: 6px;
+}
+
+.football-gallery-track::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 10px;
+}
+
+.football-gallery-track::-webkit-scrollbar-thumb {
+    background: #008c95;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .football-gallery h3 {
+        font-size: 26px;
+    }
+
+    .football-gallery-track figure {
+        flex-basis: 240px;
+    }
+
+    .football-gallery-track img {
+        height: 200px;
+    }
+}
+/* Cadrage des photos des autres sports */
+
+.autres-sports-gallery .football-gallery-track img {
+    height: 340px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #122033;
+}
+
+@media (max-width: 768px) {
+    .autres-sports-gallery .football-gallery-track img {
+        height: 300px;
+    }
+}
+/* =========================================
+   07 — CONTACT
+========================================= */
+
+.contact-section {
+    background: #101e30;
+    color: #ffffff;
+    padding: 110px 30px 70px;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-label {
+    color: #58d5d9;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.contact-title {
+    font-size: clamp(38px, 6vw, 76px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin: 35px 0 25px;
+}
+
+.contact-title span {
+    display: block;
+    color: #58d5d9;
+}
+
+.contact-intro {
+    max-width: 750px;
+    color: #aab8ca;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 55px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 28px;
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                background 0.3s ease;
+}
+
+.contact-card:hover,
+.contact-card:focus-visible {
+    transform: translateY(-7px);
+    border-color: #58d5d9;
+    background: rgba(88, 213, 217, 0.07);
+}
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(88, 213, 217, 0.12);
+    color: #58d5d9;
+    border-radius: 15px;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+.contact-card p {
+    color: #aab8ca;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    margin-bottom: 30px;
+}
+
+.contact-action {
+    color: #58d5d9;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.contact-signature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 65px;
+    color: #aab8ca;
+    font-size: 14px;
+}
+
+.contact-dot {
+    width: 8px;
+    height: 8px;
+    background: #58d5d9;
+    border-radius: 50%;
+}
+
+@media (max-width: 1000px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        padding: 70px 20px 50px;
+    }
+}
+/* =========================================
+   PIED DE PAGE
+========================================= */
+
+.portfolio-footer {
+    background: #0b1523;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 35px 30px;
+    color: #aab8ca;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-identity strong {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.footer-identity p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.footer-copyright {
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-top {
+    color: #58d5d9;
+    text-decoration: none;
+    font-size: 13px;
+    border: 1px solid rgba(88, 213, 217, 0.25);
+    border-radius: 10px;
+    padding: 12px 18px;
+    transition: background 0.3s ease;
+}
+
+.footer-top:hover {
+    background: rgba(88, 213, 217, 0.12);
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* =========================================
+   MENU DE NAVIGATION MOBILE
+========================================= */
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 900px) {
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 18px 22px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+    }
+
+    .navbar .logo {
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: 1px solid rgba(88, 213, 217, 0.3);
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 23px;
+        height: 2px;
+        background: #58d5d9;
+        border-radius: 2px;
+        transition: transform 0.3s ease,
+                    opacity 0.3s ease;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 15px 25px;
+        background: #101e30;
+        border-bottom: 1px solid rgba(88, 213, 217, 0.2);
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 15px 10px;
+        font-size: 16px;
+        text-align: left;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+/* Correction du cadrage football sur smartphone */
+
+@media (max-width: 768px) {
+
+    .passion-football .passion-football-image {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+    }
+
+    .passion-football .passion-football-image img {
+        position: static !important;
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        object-fit: contain !important;
+    }
+
+}
